@@ -1,5 +1,7 @@
 # Flycatcher Promotion Dashboard
 
+**Live demo:** [flycatcher-dashboard-prototype.netlify.app](https://flycatcher-dashboard-prototype.netlify.app/)
+
 A prototype dashboard for the **50% Deposit Top-Up** promotion (20× rollover requirement).
 It shows how the campaign is performing from a business perspective: adoption, financial exposure,
 projected returns, rollover behaviour by game category, and a risk view of suspicious accounts.
